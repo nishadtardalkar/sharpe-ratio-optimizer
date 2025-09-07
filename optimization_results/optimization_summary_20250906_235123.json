@@ -1,0 +1,652 @@
+{
+  "timestamp": "20250906_235123",
+  "optimization_date": "2025-09-06T23:51:23.327167",
+  "parameters": {
+    "risk_free_rate": 0.02,
+    "sharpe_threshold": 1,
+    "return_threshold": 0.12
+  },
+  "portfolio_metrics": {
+    "portfolio_return": 0.6667030264195372,
+    "portfolio_sharpe": 4.242940937087365,
+    "number_of_stocks": 106
+  },
+  "stocks": [
+    {
+      "symbol": "HOOD",
+      "weight": 0.044943422715478146,
+      "annual_return": 1.9792384605365616,
+      "sharpe_ratio": 2.6196843271258774
+    },
+    {
+      "symbol": "PLTR",
+      "weight": 0.043183398037941696,
+      "annual_return": 1.9171461070072982,
+      "sharpe_ratio": 2.6191956282081104
+    },
+    {
+      "symbol": "APP",
+      "weight": 0.03051904117854026,
+      "annual_return": 2.194696064464115,
+      "sharpe_ratio": 2.3353083664121037
+    },
+    {
+      "symbol": "GEV",
+      "weight": 0.04079292220471926,
+      "annual_return": 1.2732876260576886,
+      "sharpe_ratio": 2.280461995487537
+    },
+    {
+      "symbol": "TPR",
+      "weight": 0.08254092337990358,
+      "annual_return": 1.0417501635152524,
+      "sharpe_ratio": 2.2710420463345864
+    },
+    {
+      "symbol": "RCL",
+      "weight": 8.753651896950052e-06,
+      "annual_return": 0.909980297624201,
+      "sharpe_ratio": 2.067242082158707
+    },
+    {
+      "symbol": "LYV",
+      "weight": 4.937778789320424e-05,
+      "annual_return": 0.6014605286631661,
+      "sharpe_ratio": 1.9757594405567784
+    },
+    {
+      "symbol": "BK",
+      "weight": 4.883532571703667e-05,
+      "annual_return": 0.4905888599039134,
+      "sharpe_ratio": 1.9725778870568569
+    },
+    {
+      "symbol": "CNP",
+      "weight": 0.09382757439356312,
+      "annual_return": 0.367675134181297,
+      "sharpe_ratio": 1.9301507462849279
+    },
+    {
+      "symbol": "DASH",
+      "weight": 1.948793101661084e-05,
+      "annual_return": 0.7498689888321088,
+      "sharpe_ratio": 1.919081246272897
+    },
+    {
+      "symbol": "NFLX",
+      "weight": 4.6004616811703515e-05,
+      "annual_return": 0.6478505443922917,
+      "sharpe_ratio": 1.9066584976645615
+    },
+    {
+      "symbol": "JBL",
+      "weight": 0.007821924215585615,
+      "annual_return": 0.7539482427895412,
+      "sharpe_ratio": 1.904234136451948
+    },
+    {
+      "symbol": "HWM",
+      "weight": 2.0288448097063293e-05,
+      "annual_return": 0.6965053348766017,
+      "sharpe_ratio": 1.8861356160658926
+    },
+    {
+      "symbol": "T",
+      "weight": 0.05724110130334677,
+      "annual_return": 0.4294670624318062,
+      "sharpe_ratio": 1.815506294344707
+    },
+    {
+      "symbol": "APH",
+      "weight": 2.5302323565797226e-05,
+      "annual_return": 0.6446209586541936,
+      "sharpe_ratio": 1.8055256792149545
+    },
+    {
+      "symbol": "GLW",
+      "weight": 2.5277297034277815e-05,
+      "annual_return": 0.6016221592017196,
+      "sharpe_ratio": 1.79205848945559
+    },
+    {
+      "symbol": "IBKR",
+      "weight": 2.525226897526012e-05,
+      "annual_return": 0.8091257115973234,
+      "sharpe_ratio": 1.7759614575502398
+    },
+    {
+      "symbol": "UAL",
+      "weight": 2.5227239388650935e-05,
+      "annual_return": 1.0466950832612458,
+      "sharpe_ratio": 1.7580015720401092
+    },
+    {
+      "symbol": "GE",
+      "weight": 2.5202208274357007e-05,
+      "annual_return": 0.5825566198321356,
+      "sharpe_ratio": 1.7437324526656919
+    },
+    {
+      "symbol": "FAST",
+      "weight": 4.5618606607677036e-05,
+      "annual_return": 0.4457750856638126,
+      "sharpe_ratio": 1.6877718499026377
+    },
+    {
+      "symbol": "RL",
+      "weight": 2.592509796521307e-05,
+      "annual_return": 0.6834463869692594,
+      "sharpe_ratio": 1.669045831850561
+    },
+    {
+      "symbol": "VRSN",
+      "weight": 0.09387872524035276,
+      "annual_return": 0.4317392859149692,
+      "sharpe_ratio": 1.6597913765967645
+    },
+    {
+      "symbol": "VST",
+      "weight": 2.9111052262637987e-05,
+      "annual_return": 1.1686675781298215,
+      "sharpe_ratio": 1.6435845973778798
+    },
+    {
+      "symbol": "SCHW",
+      "weight": 2.9086258197469663e-05,
+      "annual_return": 0.44697893348966566,
+      "sharpe_ratio": 1.6183416908868544
+    },
+    {
+      "symbol": "STX",
+      "weight": 2.906146261899169e-05,
+      "annual_return": 0.6873163466814388,
+      "sharpe_ratio": 1.618085869511265
+    },
+    {
+      "symbol": "EME",
+      "weight": 2.9036665527111734e-05,
+      "annual_return": 0.6657796040658869,
+      "sharpe_ratio": 1.5973231522343039
+    },
+    {
+      "symbol": "FFIV",
+      "weight": 2.901186692173742e-05,
+      "annual_return": 0.4804536579731876,
+      "sharpe_ratio": 1.5813507584437367
+    },
+    {
+      "symbol": "CCL",
+      "weight": 2.8987066802776332e-05,
+      "annual_return": 0.7645307590585788,
+      "sharpe_ratio": 1.57514497750409
+    },
+    {
+      "symbol": "FOXA",
+      "weight": 2.8962265170136098e-05,
+      "annual_return": 0.451536455314153,
+      "sharpe_ratio": 1.5723027377299579
+    },
+    {
+      "symbol": "WELL",
+      "weight": 2.8937462023724347e-05,
+      "annual_return": 0.36489685967578733,
+      "sharpe_ratio": 1.5614988039490818
+    },
+    {
+      "symbol": "TTWO",
+      "weight": 4.581378073426806e-05,
+      "annual_return": 0.4850954334363654,
+      "sharpe_ratio": 1.5491407804483166
+    },
+    {
+      "symbol": "ORLY",
+      "weight": 0.014405048590468488,
+      "annual_return": 0.33298646899864387,
+      "sharpe_ratio": 1.542201487122879
+    },
+    {
+      "symbol": "AXON",
+      "weight": 3.18935653836559e-05,
+      "annual_return": 0.9081369273853558,
+      "sharpe_ratio": 1.5369816658533104
+    },
+    {
+      "symbol": "ETR",
+      "weight": 3.18689411496107e-05,
+      "annual_return": 0.42729447386531316,
+      "sharpe_ratio": 1.5219041786839003
+    },
+    {
+      "symbol": "C",
+      "weight": 3.1844315412621574e-05,
+      "annual_return": 0.5246655554240706,
+      "sharpe_ratio": 1.521140011124417
+    },
+    {
+      "symbol": "PODD",
+      "weight": 3.1819688172596634e-05,
+      "annual_return": 0.584561401007635,
+      "sharpe_ratio": 1.519158726742969
+    },
+    {
+      "symbol": "FOX",
+      "weight": 3.179505942944434e-05,
+      "annual_return": 0.43499790272947936,
+      "sharpe_ratio": 1.5117957312439896
+    },
+    {
+      "symbol": "CSCO",
+      "weight": 3.177042918307284e-05,
+      "annual_return": 0.3597137898068397,
+      "sharpe_ratio": 1.5098836327703289
+    },
+    {
+      "symbol": "MO",
+      "weight": 0.22684499281336665,
+      "annual_return": 0.31275663229376743,
+      "sharpe_ratio": 1.4942550756623636
+    },
+    {
+      "symbol": "TKO",
+      "weight": 3.767156358935935e-05,
+      "annual_return": 0.5185874017100444,
+      "sharpe_ratio": 1.4806024093636414
+    },
+    {
+      "symbol": "CME",
+      "weight": 0.061282585131294476,
+      "annual_return": 0.2854820502986955,
+      "sharpe_ratio": 1.4668380106669894
+    },
+    {
+      "symbol": "JCI",
+      "weight": 3.805041131510911e-05,
+      "annual_return": 0.47403954647421775,
+      "sharpe_ratio": 1.465634421654404
+    },
+    {
+      "symbol": "BKNG",
+      "weight": 3.8026162865117387e-05,
+      "annual_return": 0.41570524770307005,
+      "sharpe_ratio": 1.465140631547292
+    },
+    {
+      "symbol": "GILD",
+      "weight": 0.05334774182867917,
+      "annual_return": 0.4206475193126768,
+      "sharpe_ratio": 1.452740993218126
+    },
+    {
+      "symbol": "AVGO",
+      "weight": 5.683196716712415e-05,
+      "annual_return": 0.8498301397592306,
+      "sharpe_ratio": 1.4461022758373487
+    },
+    {
+      "symbol": "NTRS",
+      "weight": 4.124374534678107e-05,
+      "annual_return": 0.44442700324522844,
+      "sharpe_ratio": 1.4308998729929583
+    },
+    {
+      "symbol": "MS",
+      "weight": 4.1219691802430825e-05,
+      "annual_return": 0.49493542603799945,
+      "sharpe_ratio": 1.4273655200561233
+    },
+    {
+      "symbol": "ATO",
+      "weight": 4.119563678996885e-05,
+      "annual_return": 0.26758572110791695,
+      "sharpe_ratio": 1.4263218343087216
+    },
+    {
+      "symbol": "EBAY",
+      "weight": 0.023115123563554097,
+      "annual_return": 0.5026379868891777,
+      "sharpe_ratio": 1.4113675864680375
+    },
+    {
+      "symbol": "WYNN",
+      "weight": 0.02246154220122853,
+      "annual_return": 0.6067388071294074,
+      "sharpe_ratio": 1.4019178218880939
+    },
+    {
+      "symbol": "NI",
+      "weight": 4.3068044551687326e-05,
+      "annual_return": 0.2888228917052314,
+      "sharpe_ratio": 1.3941404175353873
+    },
+    {
+      "symbol": "EQT",
+      "weight": 5.2174175905708225e-05,
+      "annual_return": 0.5597746071312454,
+      "sharpe_ratio": 1.393160690406121
+    },
+    {
+      "symbol": "GS",
+      "weight": 4.310160200334204e-05,
+      "annual_return": 0.48615774189685423,
+      "sharpe_ratio": 1.3886324495854372
+    },
+    {
+      "symbol": "WDC",
+      "weight": 4.30776618535632e-05,
+      "annual_return": 0.6566906321301142,
+      "sharpe_ratio": 1.3861711293301333
+    },
+    {
+      "symbol": "NRG",
+      "weight": 4.3053720242593555e-05,
+      "annual_return": 0.7681487769563636,
+      "sharpe_ratio": 1.3648490583230122
+    },
+    {
+      "symbol": "AZO",
+      "weight": 0.006530735849036162,
+      "annual_return": 0.31308425067196105,
+      "sharpe_ratio": 1.3546130294909249
+    },
+    {
+      "symbol": "RJF",
+      "weight": 4.3005832636725185e-05,
+      "annual_return": 0.4040575113672331,
+      "sharpe_ratio": 1.327973512377304
+    },
+    {
+      "symbol": "EVRG",
+      "weight": 4.298188664164807e-05,
+      "annual_return": 0.2335552640014788,
+      "sharpe_ratio": 1.293483600588618
+    },
+    {
+      "symbol": "ORCL",
+      "weight": 4.295793918502338e-05,
+      "annual_return": 0.5954674649365738,
+      "sharpe_ratio": 1.2851502079051584
+    },
+    {
+      "symbol": "NDAQ",
+      "weight": 4.293399026676196e-05,
+      "annual_return": 0.31332908773378965,
+      "sharpe_ratio": 1.2771718351793768
+    },
+    {
+      "symbol": "JPM",
+      "weight": 4.2910039886774596e-05,
+      "annual_return": 0.3718393469428959,
+      "sharpe_ratio": 1.2752526118596097
+    },
+    {
+      "symbol": "PM",
+      "weight": 4.2886088044971984e-05,
+      "annual_return": 0.3657464072591038,
+      "sharpe_ratio": 1.2672027949996856
+    },
+    {
+      "symbol": "CAH",
+      "weight": 4.286213474126504e-05,
+      "annual_return": 0.31135913811579663,
+      "sharpe_ratio": 1.2638360878304897
+    },
+    {
+      "symbol": "COF",
+      "weight": 4.2838179975564364e-05,
+      "annual_return": 0.523938454370121,
+      "sharpe_ratio": 1.2573802681717012
+    },
+    {
+      "symbol": "CTVA",
+      "weight": 4.2814223747781005e-05,
+      "annual_return": 0.32989908026599934,
+      "sharpe_ratio": 1.2533332582242172
+    },
+    {
+      "symbol": "BSX",
+      "weight": 4.2790266057825296e-05,
+      "annual_return": 0.3025024373772236,
+      "sharpe_ratio": 1.2505749853961692
+    },
+    {
+      "symbol": "TEL",
+      "weight": 4.276630690560836e-05,
+      "annual_return": 0.38368392777578425,
+      "sharpe_ratio": 1.2438922949431512
+    },
+    {
+      "symbol": "EXE",
+      "weight": 4.274234629104085e-05,
+      "annual_return": 0.38904708866154103,
+      "sharpe_ratio": 1.2390774013559376
+    },
+    {
+      "symbol": "EXPE",
+      "weight": 4.271838421403346e-05,
+      "annual_return": 0.5365351183216532,
+      "sharpe_ratio": 1.228660346275489
+    },
+    {
+      "symbol": "LVS",
+      "weight": 4.269442067449698e-05,
+      "annual_return": 0.4867016383079561,
+      "sharpe_ratio": 1.2166464390522205
+    },
+    {
+      "symbol": "SYF",
+      "weight": 4.267045567234206e-05,
+      "annual_return": 0.5432490580194386,
+      "sharpe_ratio": 1.2102081457627705
+    },
+    {
+      "symbol": "WFC",
+      "weight": 4.264648920747953e-05,
+      "annual_return": 0.41728568977174374,
+      "sharpe_ratio": 1.2089339324731336
+    },
+    {
+      "symbol": "STT",
+      "weight": 4.2622521279820056e-05,
+      "annual_return": 0.3497493540851867,
+      "sharpe_ratio": 1.1951856439508861
+    },
+    {
+      "symbol": "BA",
+      "weight": 4.2598551889274414e-05,
+      "annual_return": 0.46200124106499035,
+      "sharpe_ratio": 1.1845967138317077
+    },
+    {
+      "symbol": "ANET",
+      "weight": 4.257458103575323e-05,
+      "annual_return": 0.6691159172585535,
+      "sharpe_ratio": 1.1838286368863746
+    },
+    {
+      "symbol": "NEM",
+      "weight": 6.0148439811852845e-05,
+      "annual_return": 0.4730648982307045,
+      "sharpe_ratio": 1.1835015283506765
+    },
+    {
+      "symbol": "RTX",
+      "weight": 4.252663493942724e-05,
+      "annual_return": 0.3240421083991915,
+      "sharpe_ratio": 1.1785981164819685
+    },
+    {
+      "symbol": "TRMB",
+      "weight": 4.250265969644378e-05,
+      "annual_return": 0.41849262921182495,
+      "sharpe_ratio": 1.1688857092218399
+    },
+    {
+      "symbol": "ULTA",
+      "weight": 4.247868299012759e-05,
+      "annual_return": 0.47325488252519166,
+      "sharpe_ratio": 1.1672435369762746
+    },
+    {
+      "symbol": "CBRE",
+      "weight": 4.245470482038945e-05,
+      "annual_return": 0.37232692919961186,
+      "sharpe_ratio": 1.152543741549728
+    },
+    {
+      "symbol": "GL",
+      "weight": 4.2430725187139944e-05,
+      "annual_return": 0.3354239269052199,
+      "sharpe_ratio": 1.1505458722916044
+    },
+    {
+      "symbol": "AEE",
+      "weight": 4.240674409028979e-05,
+      "annual_return": 0.22930414601163582,
+      "sharpe_ratio": 1.1470814344453266
+    },
+    {
+      "symbol": "CEG",
+      "weight": 4.238276152974968e-05,
+      "annual_return": 0.7733946830403086,
+      "sharpe_ratio": 1.142776314930229
+    },
+    {
+      "symbol": "CRWD",
+      "weight": 4.2358777505430166e-05,
+      "annual_return": 0.551063278716563,
+      "sharpe_ratio": 1.1421312973588686
+    },
+    {
+      "symbol": "MNST",
+      "weight": 4.233479201724201e-05,
+      "annual_return": 0.2921112032301431,
+      "sharpe_ratio": 1.138867643072449
+    },
+    {
+      "symbol": "PWR",
+      "weight": 4.23108050650958e-05,
+      "annual_return": 0.4563867772624251,
+      "sharpe_ratio": 1.133210009759957
+    },
+    {
+      "symbol": "META",
+      "weight": 4.2286816648902224e-05,
+      "annual_return": 0.4364386680269227,
+      "sharpe_ratio": 1.1330042172393058
+    },
+    {
+      "symbol": "NVDA",
+      "weight": 4.2262826768572e-05,
+      "annual_return": 0.5922961767915472,
+      "sharpe_ratio": 1.1319006525325224
+    },
+    {
+      "symbol": "TDY",
+      "weight": 4.223883542401562e-05,
+      "annual_return": 0.27648117018881796,
+      "sharpe_ratio": 1.1214846736049673
+    },
+    {
+      "symbol": "DRI",
+      "weight": 4.221484261514381e-05,
+      "annual_return": 0.3502166650876196,
+      "sharpe_ratio": 1.118975541414841
+    },
+    {
+      "symbol": "COIN",
+      "weight": 4.219084834186712e-05,
+      "annual_return": 0.950059613301648,
+      "sharpe_ratio": 1.0807863927836951
+    },
+    {
+      "symbol": "V",
+      "weight": 4.216685260409622e-05,
+      "annual_return": 0.264049650776025,
+      "sharpe_ratio": 1.080442795346993
+    },
+    {
+      "symbol": "WMT",
+      "weight": 4.2142855401741726e-05,
+      "annual_return": 0.27892803322469534,
+      "sharpe_ratio": 1.076871460577681
+    },
+    {
+      "symbol": "DIS",
+      "weight": 4.211885673471422e-05,
+      "annual_return": 0.33840037799933775,
+      "sharpe_ratio": 1.0751246731193584
+    },
+    {
+      "symbol": "KR",
+      "weight": 0.09375263104661362,
+      "annual_return": 0.30330169204747726,
+      "sharpe_ratio": 1.0728991819187503
+    },
+    {
+      "symbol": "GOOGL",
+      "weight": 5.288262496396696e-05,
+      "annual_return": 0.351370663469529,
+      "sharpe_ratio": 1.0701880896967575
+    },
+    {
+      "symbol": "WMB",
+      "weight": 4.4551701378727254e-05,
+      "annual_return": 0.30735711447690134,
+      "sharpe_ratio": 1.0663856521023707
+    },
+    {
+      "symbol": "WBD",
+      "weight": 4.452784973599037e-05,
+      "annual_return": 0.6173800563111342,
+      "sharpe_ratio": 1.0639302513756814
+    },
+    {
+      "symbol": "GOOG",
+      "weight": 4.450399663746469e-05,
+      "annual_return": 0.3452772996978292,
+      "sharpe_ratio": 1.0626378435466692
+    },
+    {
+      "symbol": "KMI",
+      "weight": 4.448014208306142e-05,
+      "annual_return": 0.2966403617314237,
+      "sharpe_ratio": 1.0581103860401713
+    },
+    {
+      "symbol": "HLT",
+      "weight": 4.44562860726918e-05,
+      "annual_return": 0.28380903091505233,
+      "sharpe_ratio": 1.045119790149468
+    },
+    {
+      "symbol": "CMI",
+      "weight": 4.4432428606266686e-05,
+      "annual_return": 0.329963710551883,
+      "sharpe_ratio": 1.0313991304815293
+    },
+    {
+      "symbol": "BEN",
+      "weight": 4.4408569683697547e-05,
+      "annual_return": 0.3442338352140307,
+      "sharpe_ratio": 1.0311392497804595
+    },
+    {
+      "symbol": "BLK",
+      "weight": 4.438470930489527e-05,
+      "annual_return": 0.28950777294609775,
+      "sharpe_ratio": 1.0089603001965972
+    },
+    {
+      "symbol": "URI",
+      "weight": 4.436084746977099e-05,
+      "annual_return": 0.3917801303929824,
+      "sharpe_ratio": 1.0055149556908445
+    },
+    {
+      "symbol": "TMUS",
+      "weight": 4.433698417823594e-05,
+      "annual_return": 0.3007022094389218,
+      "sharpe_ratio": 1.0041098189042434
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+Displaying latest optimization results:
+================================================================================
+Parameters:
+  Risk-Free Rate: 2.00%
+  Sharpe Threshold: 1
+  Return Threshold: 12.0%
+
+Portfolio Performance:
+  Portfolio Return: 66.15%
+  Portfolio Sharpe: 4.4286
+  Number of Stocks: 501
+
+Portfolio Composition (stocks with > 1% weight):
+Symbol   Weight     Return     Sharpe
+--------------------------------------------------
+HOOD     0.0448     197.92%    2.6197
+PLTR     0.0473     191.71%    2.6192
+APP      0.0339     219.47%    2.3353
+GEV      0.0388     127.33%    2.2805
+TPR      0.0734     104.18%    2.2710
+CNP      0.0631     36.77%     1.9302
+T        0.0198     42.95%     1.8155
+VRSN     0.0678     43.17%     1.6598
+MO       0.1894     31.28%     1.4943
+CME      0.0710     28.55%     1.4668
+GILD     0.0213     42.06%     1.4527
+WYNN     0.0151     60.67%     1.4019
+KR       0.0633     30.33%     1.0729
+DG       0.0838     36.61%     0.9894
+COR      0.0782     22.36%     0.9615
+PSKY     0.0380     47.11%     0.8671
+DLTR     0.0257     43.40%     0.8596
+NOC      0.0145     17.60%     0.5773
+
